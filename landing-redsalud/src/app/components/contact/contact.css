@@ -1,0 +1,283 @@
+.center
+{
+	width: 80em;
+    margin: 0 auto;
+}
+.center-full
+{
+	width: 95%;
+    margin: 0 auto;
+}
+#container-module-contact 
+{
+  width: 100%;
+  padding: 5em 0;
+  position: relative;
+  overflow: hidden;
+}
+.row-contant 
+{
+  width: 100%;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-between;
+}
+.contacto-form
+{
+    width: 40%;
+    position: relative;
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(13, 127, 251, 0.28);
+    padding: 1.5em 3.5em 2.5em 3.5em;
+}
+.contacto-form:before 
+{
+    content: "";
+    position: absolute;
+    top: 6.75em;
+    width: 12em;
+    height: 2px;
+    background: #0D7FFB;
+    left: 0;
+}
+.contacto-form h2 
+{
+	font: 1.8em / 1em Georama-Bold, sans-serif;
+  color: #0D7FFB;
+	position:relative;
+	padding-top:0.5em;
+	padding-bottom:1em;
+}
+.contacto-form p
+{
+	font: 1.2em / 1em Georama-Bold, sans-serif;
+  color: #333;
+}
+.contacto-form form
+{
+	display:flex;
+	flex-flow:row wrap;
+	justify-content:space-between;
+}
+.contacto-form div
+{
+	width:100%;
+}
+.contacto-form div input[type="text"] ,
+.contacto-form div input[type="email"] ,
+.contacto-form div input[type="tel"] 
+{
+    width: 100%;
+    padding: 0;
+    border: none;
+    border-bottom: 2px solid #d2d2d2;
+    font: 1em/1em Georama-Bold, sans-serif;
+    color: #5e5b5c;
+    padding-top: 1em;
+    padding-bottom: 1.2em;
+    outline: none;
+}
+.contacto-form div select 
+{
+	width: 100%;
+    padding: 0;
+    border: none;
+    border-bottom: 2px solid #d2d2d2;
+    font: 1em/1em Georama-Bold, sans-serif;
+    color: #5e5b5c;
+    padding-top: 1.1em;
+    padding-bottom: 1.1em;
+	  padding-right: 1.5em;
+    outline: none;
+	  background: url("/public/img/icon-select.webp") no-repeat 99% / 1em;	
+}
+.contacto-form div input[type="submit"]  
+{
+    font: 1em/1em Georama-Bold, sans-serif;
+    color: #fff;
+    padding: 1em 1.4em;
+    display: table;
+    margin-top: 3em;
+    box-shadow: -5px 5px 5px #8c8787;  
+	  border: none;
+	  cursor:pointer;
+	  transition: all 0.3s ease-in-out;
+	
+    background-image: linear-gradient(90deg, #293643 50%, #0D7FFB 50%);
+    background-size: 400%;
+    background-position: 100%; 
+    
+    transition: background 800ms ease-in-out, color 800ms ease-in-out;
+}
+.contacto-form div input[type="submit"]:hover 
+{
+    background-position: 0%;   
+}
+.contacto-form div textarea
+{
+    width: 100%;
+    padding: 0;
+	  padding-top:1em;
+    border: none;
+    border-bottom: 2px solid #d2d2d2;
+    font: 1em/1em Georama-Bold, sans-serif;
+    color: #5e5b5c;
+	  height:5em;
+    outline: none;
+	  resize:none;
+}
+.contacto-info 
+{
+    width: 30%;
+    padding: 2.5em;
+    display: flex;
+    flex-direction: column;
+    margin-left: 5em;
+}
+.contacto-info h3 
+{
+  font: 2em/1.2em Georama-Bold, sans-serif;
+  margin-bottom: 1.25em;
+  display: flex;
+  align-items: center;
+}
+.contacto-info p 
+{
+  font: 1.15em/1em Georama-Regular, sans-serif;
+  margin-bottom: 0.9375em;
+  position: relative;
+  padding-left: 2.5em;
+  display: flex;
+  align-items: center;
+}
+.contacto-info p span 
+{
+  font-family: Georama-Bold, sans-serif;
+  margin-right: 0.5em;
+}
+.contacto-info p:nth-child(2)::before
+{
+  content: '';
+  position: absolute;
+  top: -8px;
+  width: 1.5em;
+  height: 1.5em;
+  left: 0;
+  background: url("/img/icon-phone.svg") no-repeat center / contain;
+}
+.contacto-info p:nth-child(3)::before 
+{
+  content: '';
+  position: absolute;
+  top: -8px;
+  width: 1.5em;
+  height: 1.5em;
+  left: 0;
+  background: url("/img/icon-email.svg") no-repeat center / contain;
+}
+.contacto-info p:nth-child(4)::before 
+{
+  content: '';
+  position: absolute;
+  top: -8px;
+  width: 1.5em;
+  height: 1.5em;
+  left: 0;
+  background: url("/img/icon-ubication.svg") no-repeat center / contain;
+}
+.contacto-box 
+{
+  margin-top: 1em;
+  border: 1px solid #0D7FFB;
+  padding: 1.5625em;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 0.9375em;
+  backdrop-filter: blur(0.625em);
+  font: 1.1em/1.5em Georama-Medium, sans-serif;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0D7FFB;
+}
+
+@media screen and (max-width: 1760px)
+{
+	body 
+	{
+		font-size:13.5px;
+	}
+	
+}
+
+@media screen and (max-width: 1400px)
+{
+
+	body 
+	{
+		font-size:12.5px;
+	}
+	
+}
+
+@media screen and (max-width: 1100px)
+{
+
+	body 
+	{
+		font-size:9px;
+	}
+	.center 
+	{
+		width: 85% !important;
+	}
+	
+}
+
+@media screen and (max-width: 760px)
+{
+
+	body 
+	{
+		font-size:12px;
+		padding-top: 6em;
+	}
+	.center 
+	{
+		width: 90% !important;
+	}
+	.center-full 
+	{
+		width: 95% !important;
+	} 
+  .contacto-info 
+  {
+      width: 100%;
+      margin-left: 0;
+  }
+  .contacto-form
+  {
+      width: 100%;
+      padding: 1.5em 1.5em 2.5em 1.5em;
+  }
+  #container-module-contact 
+  {
+      padding: 0;
+  }
+  .contacto-form:before 
+  {
+      top: 6.75em;
+  }
+
+} 
+
+@media screen and (max-width: 370px)
+{
+
+	body 
+	{
+		font-size:10px;
+	}
+	
+	
+}

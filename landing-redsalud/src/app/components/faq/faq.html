@@ -1,0 +1,64 @@
+<div id="container-module-faq">
+  <div class="center">
+    <div class="row-faq">
+      <div class="title-faq">
+         <h2>Preguntas Frecuentes</h2>
+      </div>
+      <div class="groups-faq">
+        <div class="column-faq" (click)="toggleFaq(0)">
+          <div class="title-faq">
+            <h3>¿Cómo funciona el Seguro Dental RedSalud?</h3>
+          </div>
+          <div class="text-faq" *ngIf="openFaqIndex === 0">
+            <p>Pagas solo el copago y la bonificación es inmediata en línea</p>
+          </div>
+        </div>
+
+        <div class="column-faq" (click)="toggleFaq(1)">
+          <div class="title-faq">
+            <h3>¿Puedo atenderme en cualquier sede?</h3>
+          </div>
+          <div class="text-faq" *ngIf="openFaqIndex === 1">
+            <p>Sí, en toda la red de especialistas RedSalud.</p>
+          </div>
+        </div>
+
+        <div class="column-faq" (click)="toggleFaq(2)">
+          <div class="title-faq">
+            <h3>¿Tiene carencia?</h3>
+          </div>
+          <div class="text-faq" *ngIf="openFaqIndex === 2">
+            <p>No, puedes usar el seguro desde el primer día.</p>
+          </div>
+        </div>
+
+        <div class="column-faq" (click)="toggleFaq(3)">
+          <div class="title-faq">
+            <h3>¿Es necesario hacer trámites?</h3>
+          </div>
+          <div class="text-faq" *ngIf="openFaqIndex === 3">
+            <p>No, la atención es directa y sin papeleos.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
